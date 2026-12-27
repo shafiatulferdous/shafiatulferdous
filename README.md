@@ -8,7 +8,7 @@ I design SaaS and mobile products, then take them past the mockup: user flows, i
 
 | Project | What it is |
 | --- | --- |
-| [Quran Sense](https://quran-sense.expo.app) | Daily Quran habit app in Bangla and English: reading, prayer times and reminders. Designed in Figma, built with Expo and React Native using Claude Code |
+| [Quran Sense](https://quran-sense.expo.app) | Daily Quran habit app in Bangla and English: daily goal and streak, prayer times, Ruqyah, Tasbih, Qibla and reminders. Designed in Figma, built with Expo and React Native using Claude Code |
 | [Meridian](https://shafiatulferdous.github.io/meridian-website/) | Scroll-driven luxury real-estate site. Art direction and UI design, front end built with Claude Code |
 | [Motion Reel](https://shafiatulferdous.github.io/motion-reel/) | UI motion for Nexora, Finora and Fintech AI |
 | [Watt](https://shafiatulferdous.github.io/watt-prepaid-meter-app/) | Prepaid meter companion app: product design with a click-through prototype |
